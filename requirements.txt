@@ -1,0 +1,5 @@
+openai
+sounddevice
+pydantic
+numpy
+python-dotenv

@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+
+# Temporary audio recordings
+*.wav
+*.mp3
+
+# AI model weights
+*.pt
+*.onnx
+
+# Testing cache
+.pytest_cache/
+
+# IDE settings
+.vscode/
