@@ -3,3 +3,5 @@ sounddevice
 pydantic
 numpy
 python-dotenv
+opencv-python
+ultralytics
