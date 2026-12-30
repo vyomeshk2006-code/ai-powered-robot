@@ -26,3 +26,14 @@ secrets.json
 
 # IDE settings
 .vscode/
+
+# Additional AI model weights
+mobileclip_blt.ts
+weights/
+
+# Temporary model downloads
+.yolov8s-worldv2.pt.*
+
+# Computer vision outputs
+runs/
+camera_test.jpg
